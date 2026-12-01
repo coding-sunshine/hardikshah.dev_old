@@ -10365,11 +10365,6 @@ vue-meta@^2.2.2:
   dependencies:
     deepmerge "^4.2.2"
 
-vue-popover@^1.6.2:
-  version "1.6.2"
-  resolved "https://registry.yarnpkg.com/vue-popover/-/vue-popover-1.6.2.tgz#04ac356cf23b8d5e9144c61fcf63b95131307a97"
-  integrity sha1-BKw1bPI7jV6RRMYfz2O5UTEwepc=
-
 vue-router@^3.1.3:
   version "3.1.5"
   resolved "https://registry.yarnpkg.com/vue-router/-/vue-router-3.1.5.tgz#ff29b8a1e1306c526b52d4dc0532109f16c41231"
