@@ -4,7 +4,7 @@ module.exports = {
   siteName: 'Hardik Shah',
   siteUrl: `https://hardikshah.dev`,
   titleTemplate: '%s - Hardik Shah',
-  siteDescription: 'I\'m a full-stack developer based in Melbourne, Victoria specializing in building (and occasionally designing) high-quality websites and applications. 🚀',
+  siteDescription: 'I\'m a fractional CTO based in Melbourne, Australia. I retrofit AI into the product you already run, without a rewrite.',
   icon: {
     favicon: {
       src: './src/assets/images/only-logo.png',

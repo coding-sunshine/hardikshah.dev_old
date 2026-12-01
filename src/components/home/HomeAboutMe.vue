@@ -4,38 +4,39 @@
 
       <Card title="About Me">
         <p>
-          Hello! I'm Hardik, a full-stack developer based in Melbourne, Victoria who enjoys building things that live on the internet. I develop exceptional websites and web apps that provide intuitive, user friendly interfaces with efficient and modern backends.
-
+          Hello! I'm Hardik, a fractional CTO based in Melbourne, Australia. I have been building software for 18+ years, and these days I retrofit AI into the product you already run, without a rewrite.
           <h4>Early Years</h4>
           <p>
-            I joined the founding engineering team at Kraff Softwares(a startup based in Ahmedabad) where I work on a wide variety of interesting and meaningful projects on a daily basis for a Silicon Vally Reale state startup, <a target="_blank" rel="noopener noreferrer" href="http://www.terabitz.com/">Terabitz</a> in early 2006 under mentorship of Mr. Ashfaq Munshi, a former Yahoo CTO.
+            I started in 2006 on the founding engineering team at Kraff Software, a startup in Ahmedabad, building a web application for a Silicon Valley real estate startup.
           </p>
           <h4>The Journey</h4>
           <p>
-            That was just a start of the journey, which led me to work with another startup, Clubwebsite(UK), which was later acquired by the <a target="_blank" rel="noopener noreferrer" href="https://www.pitchero.com/">Pitchero</a>
-
-            In 2011 I co-founded <a target="_blank" rel="noopener noreferrer" href="https://aecordigital.com">Aecor Digital</a> and built an Indian based development and design team of 50 (and counting...)
+            From there I joined Clubwebsite in the UK. In 2011 I co-founded <a target="_blank" rel="noopener noreferrer" href="https://aecordigital.com">Aecor Digital</a> and ran its engineering as the team grew from 2 engineers to 35+ across India and a UK branch.
           </p>
           <h4>Now</h4>
           <p>
-            In 2017 I moved to Melbourne, Australia, and since then I am working as a remote CTO of <a target="_blank" rel="noopener noreferrer" href="https://aecordigital.com">Aecor Digital</a>.
+            I moved to Melbourne in 2017. Today I work as a fractional CTO, helping product companies add AI to software they already run. If that is you, <a target="_blank" rel="noopener noreferrer" href="https://calendly.com/hardsshah/30mins">book a 30 minute call</a>.
+          </p>
+          <h4>Away from the keyboard</h4>
+          <p>
+            I study Sanskrit and build apps for it. I studied mathematics and trained in animation, and I still do both. My hobby project is <a target="_blank" rel="noopener noreferrer" href="https://wanderstacks.com">wanderstacks</a>: 52 of the world's great libraries, rebuilt in a browser.
           </p>
           <p>
             Here are a few technologies I've been working with recently:
           </p>
           <ul class="bullet-list mb">
-            <li><Bullet /><a href="http://php.net/" target="_blank" rel="noopener noreferrer">PHP 7.x</a></li>
+            <li><Bullet /><a href="https://www.typescriptlang.org" target="_blank" rel="noopener noreferrer">TypeScript</a></li>
+            <li><Bullet /><a href="https://react.dev" target="_blank" rel="noopener noreferrer">React</a></li>
             <li><Bullet /><a href="https://laravel.com" target="_blank" rel="noopener noreferrer">Laravel</a></li>
-            <li><Bullet /><a href="https://tailwindcss.com" target="_blank" rel="noopener noreferrer">Tailwindcss</a></li>
           </ul>
           <ul class="bullet-list mb">
-            <li><Bullet /><a href="https://vuejs.org" target="_blank" rel="noopener noreferrer">Vue JS</a></li>
-            <li><Bullet /><a href="https://www.nativescript.org" target="_blank" rel="noopener noreferrer">NativeScript</a></li>
-            <li><Bullet /><a href="https://jamstack.org" target="_blank" rel="noopener noreferrer">JAMStack</a></li>
+            <li><Bullet /><a href="https://www.python.org" target="_blank" rel="noopener noreferrer">Python</a></li>
+            <li><Bullet /><a href="https://www.anthropic.com/claude" target="_blank" rel="noopener noreferrer">Claude and LLMs</a></li>
+            <li><Bullet /><a href="https://expo.dev" target="_blank" rel="noopener noreferrer">Expo</a></li>
           </ul>
           <ul class="bullet-list mb">
-            <li><Bullet /><a href="https://www.mysql.com" target="_blank" rel="noopener noreferrer">MySql</a></li>
-            <li><Bullet /><a href="https://git-scm.com" target="_blank" rel="noopener noreferrer">Git</a></li>
+            <li><Bullet /><a href="https://astro.build" target="_blank" rel="noopener noreferrer">Astro</a></li>
+            <li><Bullet /><a href="https://playwright.dev" target="_blank" rel="noopener noreferrer">Playwright</a></li>
             <li><Bullet /><a href="https://aws.amazon.com" target="_blank" rel="noopener noreferrer">AWS</a></li>
           </ul>
       </Card>

@@ -17,22 +17,22 @@
               Mobile
             </div>
             <div v-show="currentText == 2" key="2">
-              Serverless Apps
+              AI features
             </div>
             <div v-show="currentText == 3" key="3">
-              Modern PWAs
+              AI agents
             </div>
             <div v-show="currentText == 4" key="4">
-              Laravel
+              Search
             </div>
             <div v-show="currentText == 5" key="5">
-              Vue
+              Engineering teams
             </div>
           </transition-group>
         </h1>
 
         <p class="intro__lead lead post mb">
-            I'm a full-stack developer based in Melbourne, Victoria specializing in building (and occasionally designing) high-quality websites and applications. 🚀
+            I'm a fractional CTO based in Melbourne, Australia. I retrofit AI into the product you already run, without a rewrite.
         </p>
         <p class="intro__links">
           <a  href="#contact" class="button primary button--large">
