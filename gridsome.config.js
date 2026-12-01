@@ -46,12 +46,6 @@ module.exports = {
 
   plugins: [
     {
-      use: '@gridsome/plugin-google-analytics',
-      options: {
-        id: 'UA-160072651-2'
-      }
-    },
-    {
       use: '@gridsome/plugin-critical',
       options: {
         paths: ['/'],

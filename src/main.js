@@ -39,4 +39,18 @@ export default function (Vue, { head, router, isServer }) {
     type: 'text/css',
     cssText: typography.toString()
   })
+
+  // Google Analytics 4. Page views on route changes come from the
+  // property's enhanced measurement, so no router hook is needed.
+  if (!isServer && process.env.NODE_ENV === 'production') {
+    const id = 'G-X88FBP2EFT'
+    const tag = document.createElement('script')
+    tag.async = true
+    tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + id
+    document.head.appendChild(tag)
+    window.dataLayer = window.dataLayer || []
+    window.gtag = function () { window.dataLayer.push(arguments) }
+    window.gtag('js', new Date())
+    window.gtag('config', id)
+  }
 }
