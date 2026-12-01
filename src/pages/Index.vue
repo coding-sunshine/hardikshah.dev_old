@@ -37,7 +37,7 @@ export default {
   },
   
   metaInfo: {
-    title: 'Hardik Shah personal site'
+    title: 'Fractional CTO in Melbourne'
   }
 }
 </script>

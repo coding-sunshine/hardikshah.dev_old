@@ -2,9 +2,12 @@
 	<Card class="contact" id="mc_embed_signup">
 		<p class="mb-half"><strong>👋 Say Hi.</strong></p>
 		<p>
-			My inbox is always open. Whether for a potential project or just to say hi, I'll try my best to answer your email!
+			If you have a product that should be doing more with AI, book a 30 minute call. For anything else my inbox is open, and I'll try my best to answer your email.
 		</p>
 		<p class="home-links text-center ">
+			<a target="_blank" rel="noopener noreferrer" href="https://calendly.com/hardsshah/30mins" class="button primary button--large">
+				<span>Book a call</span>
+			</a>
 			<a  href="mailto:mail.hardikshah@gmail.com" class="button primary button--large">
 				<span>Say Hi! 👋</span>
 			</a>

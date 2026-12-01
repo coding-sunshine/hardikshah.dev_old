@@ -1,12 +1,13 @@
 ---
-title: Kraff Software
-filepath: Web Developer
+title: Kraff Softwares
+filepath: Sr. Software Engineer | Jun 2006 to Nov 2009
 filetype: js
-order: 3
+order: 6
 ---
 <ul class="bullet-list mb">
-    <li class="emoji telescope">Building and maintaining a web application for a US based real estate startup.</li>
-    <li class="emoji telescope">Creating and managing API's for third-party use.</li>
-    <li class="emoji telescope">Mobile friendly web development.</li>
-    <li class="emoji telescope">Web development using technologies including PHP, MySql, Ajax, X/HTML, CSS, Javascript, iPhone Web Development, API Development.</li>
+    <li class="emoji telescope"> Built and maintained web applications for a US-based firm</li>
+    <li class="emoji telescope"> Chose the front-end technologies</li>
+    <li class="emoji telescope"> Built and ran APIs for third-party integration</li>
+    <li class="emoji telescope"> Made the web builds work on mobile, including iPhone web development</li>
 </ul>
+<p>Stack: PHP, MySQL, Ajax, HTML, CSS, JavaScript.</p>
