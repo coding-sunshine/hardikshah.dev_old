@@ -105,8 +105,8 @@ export default {
 		padding: 0.6rem 0.75rem;
 		font: inherit;
 		color: var(--body-color);
-		background: var(--bg);
-		border: 1px solid var(--border-color-darker);
+		background: rgba(127, 127, 127, 0.12);
+		border: 1px solid rgba(127, 127, 127, 0.55);
 		border-radius: var(--border-radius);
 	}
 
