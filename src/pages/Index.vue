@@ -12,10 +12,6 @@
     <LazyHydrate when-visible>
       <home-experience />
     </LazyHydrate>
-
-    <LazyHydrate when-visible>
-      <home-blog />
-    </LazyHydrate>
     
   </Layout>
 </template>
@@ -24,7 +20,6 @@
 import LazyHydrate from 'vue-lazy-hydration'
 import HomeIntro from '@/components/home/HomeIntro.vue'
 import HomeAboutMe from '@/components/home/HomeAboutMe.vue'
-import HomeBlog from '@/components/home/HomeBlog.vue'
 import HomeExperience from '@/components/home/HomeExperience.vue'
 
 export default {
@@ -32,12 +27,19 @@ export default {
     LazyHydrate,
     HomeIntro,
     HomeAboutMe,
-    HomeExperience,
-    HomeBlog
+    HomeExperience
   },
   
   metaInfo: {
-    title: 'Fractional CTO in Melbourne'
+    title: 'Fractional CTO in Melbourne',
+    meta: [
+      { property: 'og:type', content: 'website' },
+      { property: 'og:url', content: 'https://hardikshah.dev/' },
+      { property: 'og:title', content: 'Hardik Shah, Fractional CTO in Melbourne' },
+      { property: 'og:description', content: 'I retrofit AI into the product you already run, without a rewrite.' },
+      { property: 'og:image', content: 'https://hardikshah.dev/share.png' },
+      { name: 'twitter:card', content: 'summary_large_image' }
+    ]
   }
 }
 </script>

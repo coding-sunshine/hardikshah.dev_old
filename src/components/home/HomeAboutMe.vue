@@ -4,7 +4,7 @@
 
       <Card title="About Me">
         <p>
-          Hello! I'm Hardik, a fractional CTO based in Melbourne, Australia. I have been building software for 18+ years, and these days I retrofit AI into the product you already run, without a rewrite.
+          Hello! I'm Hardik, a fractional CTO based in Melbourne, Australia. I have been building software for 20+ years, and these days I retrofit AI into the product you already run, without a rewrite.
           <h4>Early Years</h4>
           <p>
             I started in 2006 on the founding engineering team at Kraff Softwares, a startup in Ahmedabad, building web applications for a US-based firm.
